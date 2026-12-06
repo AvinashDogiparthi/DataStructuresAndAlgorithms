@@ -2,7 +2,6 @@
 
 The **Two Pointers** pattern is a powerful problem-solving technique where we use two pointers (indices, iterators, or references) to traverse a data structure like an array, linked list, or string.  
 It helps optimize problems that require searching, comparing, or partitioning elements in **O(n)** or **O(n log n)** instead of brute-force **O(n²)**.
-
 ---
 
 ## Types of Two Pointers
@@ -86,3 +85,4 @@ It helps optimize problems that require searching, comparing, or partitioning el
 | **Fast–Slow Pointers** | Move at different speeds | Detect cycles, find middle, duplicate detection |
 
 The **Two Pointers Pattern** is one of the most fundamental and versatile strategies in algorithms. Mastering both variations will make solving problems much faster and more intuitive.
+This is end of pattern concept
